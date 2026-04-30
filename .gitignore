@@ -1,0 +1,6 @@
+data/
+*.csv
+venv/
+__pycache__/
+.vscode/
+*.png
